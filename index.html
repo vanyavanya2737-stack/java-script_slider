@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Completed projects</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slider.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="project-slider" aria-labelledby="projects-title">
+      <header class="project-slider__intro">
+        <h1 class="project-slider__title" id="projects-title">
+          Completed<br>projects
+        </h1>
+        <p class="project-slider__description">
+          Only a small part of the work performed by our company is presented<br class="project-slider__line-break">
+          on the site. For 14 years on in the construction<br class="project-slider__line-break">
+          market we have made happy more than 1000 families
+        </p>
+      </header>
+
+      <nav class="project-slider__links" aria-label="Projects"></nav>
+
+      <dl class="project-slider__details" id="project-details">
+        <div>
+          <dt>City:</dt>
+          <dd><span data-field="city"></span><br><span data-field="property"></span></dd>
+        </div>
+        <div>
+          <dt>Apartment area:</dt>
+          <dd data-field="area"></dd>
+        </div>
+        <div>
+          <dt>Repair time:</dt>
+          <dd data-field="duration"></dd>
+        </div>
+        <div>
+          <dt>Repair cost:</dt>
+          <dd data-field="cost"></dd>
+        </div>
+      </dl>
+
+      <figure class="project-slider__photo"></figure>
+
+      <div class="project-slider__controls" role="group" aria-label="Slider controls">
+        <button class="project-slider__arrow" type="button" data-step="-1" aria-label="Previous project">
+          <span class="project-slider__arrow-icon project-slider__arrow-icon--previous" aria-hidden="true"></span>
+        </button>
+        <div class="project-slider__dots" role="group" aria-label="Select a project"></div>
+        <button class="project-slider__arrow" type="button" data-step="1" aria-label="Next project">
+          <span class="project-slider__arrow-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <p class="project-slider__status" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
